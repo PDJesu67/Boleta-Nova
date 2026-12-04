@@ -1,0 +1,11 @@
+# Visual Studio / .NET Framework
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+publish/
+*.pfx
+# La carpeta packages SÍ se incluye para compilar sin internet
+!packages/
