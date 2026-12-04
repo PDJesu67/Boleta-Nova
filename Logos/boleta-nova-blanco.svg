@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="256" viewBox="0 0 620 256"><title>Boleta Nova</title>
+  <path d="M60 44 H150 L192 86 V214 Q192 234 172 234 H60 Q40 234 40 214 V64 Q40 44 60 44 Z" fill="#F59E0B"/>
+  <path d="M150 44 V74 Q150 86 162 86 H192 Z" fill="#D97706"/>
+  <rect x="62" y="112" width="96" height="9" rx="4.5" fill="#FFFBF2" opacity="0.9"/>
+  <rect x="62" y="134" width="76" height="9" rx="4.5" fill="#FFFBF2" opacity="0.9"/>
+  <rect x="62" y="156" width="56" height="9" rx="4.5" fill="#FFFBF2" opacity="0.9"/>
+  <g transform="rotate(-14 112 44)">
+    <path d="M80 50 V72 Q112 88 144 72 V50 Z" fill="#115E59"/>
+    <polygon points="52,44 112,18 172,44 112,70" fill="#0F766E"/>
+    <path d="M112 44 L160 56 L160 82" fill="none" stroke="#115E59" stroke-width="4" stroke-linecap="round"/>
+    <rect x="155" y="80" width="10" height="16" rx="3" fill="#115E59"/>
+    <circle cx="112" cy="44" r="5" fill="#115E59"/>
+  </g>
+  <circle cx="178" cy="196" r="44" fill="#0F766E"/>
+  <circle cx="178" cy="196" r="37" fill="#0F766E"/>
+  <path d="M159 197 L172 210 L198 183" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M234 119 Q237.64 128.36 247 132 Q237.64 135.64 234 145 Q230.36 135.64 221 132 Q230.36 128.36 234 119 Z" fill="#F59E0B"/><path d="M240 227 Q242.52 233.48 249 236 Q242.52 238.52 240 245 Q237.48 238.52 231 236 Q237.48 233.48 240 227 Z" fill="#F59E0B"/><path d="M22 212 Q24.8 219.2 32 222 Q24.8 224.8 22 232 Q19.2 224.8 12 222 Q19.2 219.2 22 212 Z" fill="#F59E0B"/>
+  <text x="270" y="132" font-family="'Segoe UI','DejaVu Sans',Arial,sans-serif" font-weight="700" font-size="74" fill="#FFFFFF">Boleta</text>
+  <text x="272" y="196" font-family="'Segoe UI','DejaVu Sans',Arial,sans-serif" font-weight="700" font-size="58" letter-spacing="6" fill="#F59E0B">NOVA</text>
+</svg>

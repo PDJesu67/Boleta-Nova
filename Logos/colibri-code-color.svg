@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="140" viewBox="0 0 460 140">
+  <title>Colibrí Code</title>
+  <polygon points="70,6 125.4,38 125.4,102 70,134 14.6,102 14.6,38" fill="#0F766E"/>
+  <g transform="rotate(-22 60 48)" font-family="Consolas,'DejaVu Sans Mono',monospace" font-weight="700" font-size="54" fill="#FCD34D"><text x="34" y="66">{</text><text x="64" y="66">}</text></g>
+  <path d="M48 82 Q34 92 22 104 Q36 98 44 96 Q38 106 34 116 Q48 102 56 90 Z" fill="#F59E0B"/>
+  <ellipse cx="63" cy="74" rx="23" ry="12.5" transform="rotate(-28 63 74)" fill="#F59E0B"/>
+  <circle cx="84" cy="59" r="11.5" fill="#F59E0B"/>
+  <polygon points="93,55.5 119,50.5 119,53.5 94,62" fill="#F59E0B"/>
+  <rect x="120.5" y="43" width="3.2" height="18" rx="1" fill="#FFFFFF"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/></rect>
+  <circle cx="87.5" cy="57" r="3.6" fill="#FFFFFF"/>
+  <circle cx="88.3" cy="57.2" r="1.7" fill="#0F766E"/>
+  <text x="146" y="80" font-family="'Segoe UI','DejaVu Sans',Arial,sans-serif" font-weight="700" font-size="56" fill="#0F766E">Colibrí</text>
+  <text x="149" y="114" font-family="'Segoe UI','DejaVu Sans',Arial,sans-serif" font-weight="600" font-size="23" letter-spacing="11" fill="#F59E0B">CODE</text>
+</svg>
